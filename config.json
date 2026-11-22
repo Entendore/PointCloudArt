@@ -1,0 +1,21 @@
+{
+  "num_points": 20000,
+  "canvas_size": 800,
+  "radius_3d": 10,
+  "frames": 200,
+  "fps": 30,
+  "interval": 33,
+  "base_speed": 0.05,
+  "point_size": 1,
+  "alpha": 0.8,
+  "dpi": 100,
+  "figure_size": [
+    8,
+    8
+  ],
+  "output_folder": "output",
+  "gifs_per_variant": 1,
+  "background_color": "#000000",
+  "random_seed": null,
+  "color_by": "distance"
+}
